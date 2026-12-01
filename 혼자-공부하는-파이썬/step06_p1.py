@@ -16,7 +16,8 @@ n_reverse = []
 
 for num in range(n):
     values.append(int(input()))
-
+    for v in valuse:
+        
     
 n_sum = sum(values)
 n_min = min(values)
