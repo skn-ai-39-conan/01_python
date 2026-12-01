@@ -8,8 +8,21 @@ append_value = int(input())
 insert_index, insert_value = map(int, input().split())
 remove_value = int(input())
 query_value = int(input())
+
+map_items = list(map(int, items))
 # 3) 목록을 바꾸고 확인 결과와 합계를 준비해 보세요.
+map_items.append(int(append_value))
+map_items.insert(int(insert_index), int(insert_value))
+#map_items.remove(remove_value) if int(remove_value) in map_items else None
+mmm = map_items
+if remove_value in map_items:
+    map_items.remove(remove_value)
+tf = '있음' if query_value in map_items else '없음'
+
 # TODO: 목록을 바꾸고, 포함 여부와 합계를 담으세요.
-result = ...
+result = f"""목록: {map_items}
+포함 여부: {tf}
+합계: {sum(map_items)}"""
+
 # 4) 정해진 형식으로 결과를 출력해 보세요.
 print(result)
