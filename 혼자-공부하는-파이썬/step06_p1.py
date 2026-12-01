@@ -15,8 +15,6 @@ n_reverse_arr = []
 n_reverse = []
 
 for num in range(n):
-    if num % 2 == 0:
-        n_even_index.append([n].index(num))
     values.append(int(input()))
 
     
