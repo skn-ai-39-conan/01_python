@@ -6,7 +6,17 @@ mode = input().strip()
 # 2) 학생 점수를 읽어요.
 scores = list(map(int, input().split()))
 # 3) 기준에 맞는 학생을 찾고 출력할 결과를 준비해요.
+# 3  == n
+# 70 == mode
+# [80, 65, 90]  == socres
+
+
+
+
 # TODO: 번호와 점수를 함께 살펴보세요.
-result = None
+result = f"""{n}
+{mode}
+{scores}
+"""
 # 4) 준비한 결과를 출력해요.
 print(result)
