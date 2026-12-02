@@ -10,13 +10,20 @@ scores = list(map(int, input().split()))
 # 70 == mode
 # [80, 65, 90]  == socres
 
+num = []
+score = []
 
-
+for student in range(1, n):
+    if scores[int(student)] >= int(mode):
+        num.append(student + 1)
+        score.append(scores[int(student)])
 
 # TODO: 번호와 점수를 함께 살펴보세요.
 result = f"""{n}
 {mode}
 {scores}
+{num}
+{score}
 """
 # 4) 준비한 결과를 출력해요.
 print(result)
